@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".ViewColor">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/view_color_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:title="Color Value"
+        android:background="@color/design_default_color_on_primary"
+        app:titleTextColor="@color/black"
+        app:navigationIcon="@drawable/arrow_back_30dp_000000_fill0_wght400_grad0_opsz24">
+    </androidx.appcompat.widget.Toolbar>
+    <View
+        android:id="@+id/view_color_viewcard"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        app:layout_constraintTop_toBottomOf="@+id/view_color_toolbar"
+        android:background="#F00101"
+        >
+    </View>
+    <TextView
+        android:id="@+id/view_color_viewname"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/view_color_viewcard"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:text="Colorname"
+        android:textSize="25sp"
+        android:layout_marginTop="20dp">
+    </TextView>
+    <TextView
+        android:id="@+id/view_color_hexcode"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@+id/view_color_viewname"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:text="#FFFFFFF"
+        android:textSize="20dp"
+        android:layout_marginTop="5dp">
+    </TextView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

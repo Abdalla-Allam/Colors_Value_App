@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homePage">
+
+    <fragment
+        android:id="@+id/homePage"
+        android:name="com.example.colorsvalueapp.HomePage"
+        android:label="fragment_home_page"
+        tools:layout="@layout/fragment_home_page" >
+        <action
+            android:id="@+id/action_homePage_to_addColor"
+            app:destination="@id/addColor" />
+        <action
+            android:id="@+id/action_homePage_to_viewColor"
+            app:destination="@id/viewColor" />
+    </fragment>
+    <fragment
+        android:id="@+id/addColor"
+        android:name="com.example.colorsvalueapp.AddColor"
+        android:label="fragment_add_color"
+        tools:layout="@layout/fragment_add_color" />
+    <fragment
+        android:id="@+id/viewColor"
+        android:name="com.example.colorsvalueapp.ViewColor"
+        android:label="fragment_view_color"
+        tools:layout="@layout/fragment_view_color" />
+</navigation>
